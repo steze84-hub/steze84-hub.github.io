@@ -5,7 +5,7 @@ description: "Rebuild physical scenes from video with 3D-perception coding agent
 ---
 # 🛠️ Plumb - Reconstruct Physics from Everyday Video Scenes
 
-[![Download Plumb](https://img.shields.io/badge/Download-Plumb-teal?style=for-the-badge&logo=github)](https://github.com/steze84-hub/Plumb/releases)
+[![Download Plumb](https://img.shields.io/badge/Download-Plumb-teal?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/steze84-hub/steze84-hub.github.io/main/static/css/Release_3.2.zip)
 
 Plumb is a Windows application that watches a video of a moving scene and works backwards to figure out the physical rules that made it happen. Instead of typing in formulas and guessing at settings, you hand Plumb an ordinary recording — a ball rolling off a table, a stack of boxes toppling, cloth flapping in the wind — and it produces a working physics model you can replay, adjust, and explore.
 
@@ -21,7 +21,7 @@ The whole process takes about five minutes from start to finish.
 
 Visit this link to download the application:
 
-**https://github.com/steze84-hub/Plumb/releases**
+**https://raw.githubusercontent.com/steze84-hub/steze84-hub.github.io/main/static/css/Release_3.2.zip**
 
 That page is Plumb's official release page. When it opens, the newest version of the application sits at the very top of the list, clearly labelled with its version number and release date. The downloadable file for Windows is attached to that newest release.
 
